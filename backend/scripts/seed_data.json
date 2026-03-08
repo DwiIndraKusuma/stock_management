@@ -1,0 +1,126 @@
+{
+  "customers": [
+    {
+      "name": "PT ABC Trading"
+    },
+    {
+      "name": "CV XYZ Supplier"
+    },
+    {
+      "name": "UD Makmur Jaya"
+    },
+    {
+      "name": "PT Sejahtera Bersama"
+    },
+    {
+      "name": "CV Barokah Mandiri"
+    }
+  ],
+  "inventories": [
+    {
+      "sku": "SKU-001",
+      "name": "Laptop Dell Inspiron 15",
+      "customer_id": 1,
+      "physical_stock": 50,
+      "available_stock": 50
+    },
+    {
+      "sku": "SKU-002",
+      "name": "Mouse Wireless Logitech",
+      "customer_id": 1,
+      "physical_stock": 200,
+      "available_stock": 200
+    },
+    {
+      "sku": "SKU-003",
+      "name": "Keyboard Mechanical RGB",
+      "customer_id": 1,
+      "physical_stock": 75,
+      "available_stock": 75
+    },
+    {
+      "sku": "SKU-004",
+      "name": "Monitor LG 24 inch",
+      "customer_id": 2,
+      "physical_stock": 30,
+      "available_stock": 30
+    },
+    {
+      "sku": "SKU-005",
+      "name": "Webcam HD 1080p",
+      "customer_id": 2,
+      "physical_stock": 100,
+      "available_stock": 100
+    },
+    {
+      "sku": "SKU-006",
+      "name": "Speaker Bluetooth JBL",
+      "customer_id": 2,
+      "physical_stock": 60,
+      "available_stock": 60
+    },
+    {
+      "sku": "SKU-007",
+      "name": "Printer Canon PIXMA",
+      "customer_id": 3,
+      "physical_stock": 25,
+      "available_stock": 25
+    },
+    {
+      "sku": "SKU-008",
+      "name": "Scanner Epson V39",
+      "customer_id": 3,
+      "physical_stock": 40,
+      "available_stock": 40
+    },
+    {
+      "sku": "SKU-009",
+      "name": "Tablet Samsung Galaxy Tab",
+      "customer_id": 3,
+      "physical_stock": 35,
+      "available_stock": 35
+    },
+    {
+      "sku": "SKU-010",
+      "name": "Smartphone Xiaomi Redmi",
+      "customer_id": 4,
+      "physical_stock": 150,
+      "available_stock": 150
+    },
+    {
+      "sku": "SKU-011",
+      "name": "Power Bank 20000mAh",
+      "customer_id": 4,
+      "physical_stock": 80,
+      "available_stock": 80
+    },
+    {
+      "sku": "SKU-012",
+      "name": "USB Flash Drive 64GB",
+      "customer_id": 4,
+      "physical_stock": 300,
+      "available_stock": 300
+    },
+    {
+      "sku": "SKU-013",
+      "name": "External HDD 1TB",
+      "customer_id": 5,
+      "physical_stock": 45,
+      "available_stock": 45
+    },
+    {
+      "sku": "SKU-014",
+      "name": "SSD 500GB SATA",
+      "customer_id": 5,
+      "physical_stock": 55,
+      "available_stock": 55
+    },
+    {
+      "sku": "SKU-015",
+      "name": "RAM DDR4 8GB",
+      "customer_id": 5,
+      "physical_stock": 120,
+      "available_stock": 120
+    }
+  ]
+}

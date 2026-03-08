@@ -1,0 +1,13 @@
+.report-page {
+  width: 100%;
+}
+
+.report-page h1 {
+  margin-bottom: 0.5rem;
+  color: #111827;
+}
+
+.report-description {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
